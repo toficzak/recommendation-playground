@@ -1,4 +1,4 @@
-package com.github.toficzak.recommendation_playground.entity;
+package com.github.toficzak.recommendation_playground.domain;
 
 import java.time.Instant;
 import lombok.Getter;

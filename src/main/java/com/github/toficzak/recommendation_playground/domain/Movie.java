@@ -1,4 +1,4 @@
-package com.github.toficzak.recommendation_playground.entity;
+package com.github.toficzak.recommendation_playground.domain;
 
 public class Movie {
     Long id;

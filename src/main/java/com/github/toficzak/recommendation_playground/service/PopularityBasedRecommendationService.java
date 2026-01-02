@@ -1,6 +1,6 @@
 package com.github.toficzak.recommendation_playground.service;
 
-import com.github.toficzak.recommendation_playground.entity.Interaction;
+import com.github.toficzak.recommendation_playground.domain.Interaction;
 import com.github.toficzak.recommendation_playground.repo.InteractionRepository;
 import com.github.toficzak.recommendation_playground.repo.UserRepository;
 import java.util.List;

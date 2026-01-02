@@ -1,11 +1,13 @@
-package com.github.toficzak.recommendation_playground.repo;
+package com.github.toficzak.recommendation_playground;
 
-import com.github.toficzak.recommendation_playground.entity.Movie;
+import com.github.toficzak.recommendation_playground.domain.Movie;
 import java.util.List;
-import org.springframework.stereotype.Repository;
 
-@Repository
-public class InMemoryMovieRepository implements MovieRepository {
+public class TestMovies {
+
+    public static List<Movie> create() {
+        return movies;
+    }
 
     private static final List<Movie> movies = List.of(
             new Movie(1L, "The Shawshank Redemption"),
@@ -19,10 +21,4 @@ public class InMemoryMovieRepository implements MovieRepository {
             new Movie(9L, "Interstellar"),
             new Movie(10L, "Gladiator")
     );
-
-
-    @Override
-    public List<Movie> findAll() {
-        return movies;
-    }
 }
